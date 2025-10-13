@@ -9,6 +9,10 @@ requirements = []
 path = 'contracts/Tokenized-Micro-Insurance-for-Fishermen.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.loyalty-rewards]
+path = 'contracts/loyalty-rewards.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
